@@ -1,4 +1,3 @@
-// Edit these two lines to update every header and footer.
 const studentName = "Nathanniel Calma";
 const classSection = "C506-301I";
 
